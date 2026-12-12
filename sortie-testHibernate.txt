@@ -1,0 +1,20 @@
+﻿d�c. 12, 2026 12:40:43 PM org.hibernate.Version logVersion
+INFO: HHH000412: Hibernate ORM core version 5.6.9.Final
+d�c. 12, 2026 12:40:44 PM org.hibernate.annotations.common.reflection.java.JavaReflectionManager <clinit>
+INFO: HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+d�c. 12, 2026 12:40:45 PM org.hibernate.dialect.Dialect <init>
+INFO: HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+Hibernate: 
+    
+    create table products (
+       id bigint not null auto_increment,
+        name varchar(255) not null,
+        price double precision not null,
+        primary key (id)
+    ) engine=InnoDB
+d�c. 12, 2026 12:40:46 PM org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator initiateService
+INFO: HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+Contexte Spring initialis� avec succ�s !
+SessionFactory    : true
+DataSource        : true
+TransactionManager: true

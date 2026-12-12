@@ -1,0 +1,8 @@
+target/
+cp.txt
+.render.html
+.idea/
+*.iml
+.classpath
+.project
+.settings/

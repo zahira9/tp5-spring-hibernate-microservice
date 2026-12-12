@@ -1,0 +1,28 @@
+﻿=== com.microservice.product.TestHibernate ===
+Contexte Spring initialisé avec succès !
+SessionFactory    : true
+DataSource        : true
+TransactionManager: true
+
+=== com.microservice.product.MainApp ===
+Produit ajouté avec succès ! Total en base : 1
+Produits : [Product{id=1, name='Microservice Gateway', price=149.99}]
+Produits > 100 : [Product{id=1, name='Microservice Gateway', price=149.99}]
+Recherche 'gateway' : [Product{id=1, name='Microservice Gateway', price=149.99}]
+
+=== mvn test ===
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0 -- ProductServiceTest
+
+=== MySQL (product_db) ===
+Tables_in_product_db
+products
+
+CREATE TABLE products (
+  id bigint NOT NULL AUTO_INCREMENT,
+  name varchar(255) NOT NULL,
+  price double NOT NULL,
+  PRIMARY KEY (id)
+)
+
+id  name                  price
+1   Microservice Gateway  149.99

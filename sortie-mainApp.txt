@@ -1,0 +1,53 @@
+﻿d�c. 12, 2026 12:40:47 PM org.hibernate.Version logVersion
+INFO: HHH000412: Hibernate ORM core version 5.6.9.Final
+d�c. 12, 2026 12:40:48 PM org.hibernate.annotations.common.reflection.java.JavaReflectionManager <clinit>
+INFO: HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+d�c. 12, 2026 12:40:48 PM org.hibernate.dialect.Dialect <init>
+INFO: HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+d�c. 12, 2026 12:40:50 PM org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator initiateService
+INFO: HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+Hibernate: 
+    insert 
+    into
+        products
+        (name, price) 
+    values
+        (?, ?)
+Hibernate: 
+    select
+        product0_.id as id1_0_,
+        product0_.name as name2_0_,
+        product0_.price as price3_0_ 
+    from
+        products product0_
+Produit ajout� avec succ�s ! Total en base : 1
+Hibernate: 
+    select
+        product0_.id as id1_0_,
+        product0_.name as name2_0_,
+        product0_.price as price3_0_ 
+    from
+        products product0_
+Produits : [Product{id=1, name='Microservice Gateway', price=149.99}]
+Hibernate: 
+    select
+        product0_.id as id1_0_,
+        product0_.name as name2_0_,
+        product0_.price as price3_0_ 
+    from
+        products product0_ 
+    where
+        product0_.price>? 
+    order by
+        product0_.price DESC
+Produits > 100 : [Product{id=1, name='Microservice Gateway', price=149.99}]
+Hibernate: 
+    select
+        product0_.id as id1_0_,
+        product0_.name as name2_0_,
+        product0_.price as price3_0_ 
+    from
+        products product0_ 
+    where
+        lower(product0_.name) like ?
+Recherche 'gateway' : [Product{id=1, name='Microservice Gateway', price=149.99}]
